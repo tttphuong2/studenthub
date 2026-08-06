@@ -31,7 +31,7 @@ $safeName = htmlspecialchars(
 
 <body>
     <main class="container">
-        <h1>Xin chào, <?= $safeName ?>! Đây là buổi thực hành đầu tiên</h1>
+        <h1>Xin chào, <?= $safeName ?>! Đây là buổi thực hành đầu tiên.OK</h1>
 
         <p>
             Project StudentHub đang chạy thành công bằng PHP.
